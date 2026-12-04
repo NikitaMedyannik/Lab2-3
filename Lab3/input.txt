@@ -1,0 +1,26 @@
+help
+look
+xyz
+go west
+go
+take
+use xyz
+use balloon
+go east
+take fuel
+look
+take fuel
+go north
+use balloon
+use fuel
+use fuel
+go west
+use balloon
+go south
+use fuel
+go east
+go north
+go east
+exit
+go north
+exit
