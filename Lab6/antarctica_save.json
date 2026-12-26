@@ -1,0 +1,17 @@
+{
+    "module": "diesel",
+    "temperature": -20,
+    "temps": {
+        "living": -10,
+        "lab": -12,
+        "storage": -19,
+        "diesel": -20,
+        "hangar": -20,
+        "exit": -22
+    },
+    "inventory": [
+        "fuel"
+    ],
+    "heating": false,
+    "comm_lost": false
+}
